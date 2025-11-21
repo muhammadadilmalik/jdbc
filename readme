@@ -1,0 +1,3 @@
+mvn clean install
+mvn clean package
+java -jar C:\Projects\Personal\BCS-JDBC\target\bcs-jdbc-1.0-SNAPSHOT.jar
